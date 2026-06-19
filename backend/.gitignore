@@ -1,0 +1,15 @@
+## Build output
+bin/
+obj/
+
+## Visual Studio
+*.user
+.vs/
+
+## Sensitive / environment-specific config
+appsettings.Development.json
+
+## SQLite database files
+*.db
+*.db-shm
+*.db-wal
